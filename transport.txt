@@ -1,0 +1,24 @@
+Name: anose
+Speed: 12 km/h
+Capacity: 1 persons
+
+Name: Lanose
+Speed: -21 km/h
+Capacity: 2 persons
+
+Name: dgdfg
+Speed: -12 km/h
+Capacity: 1 persons
+
+Name: Lanose
+Speed: 12 km/h
+Capacity: 15 persons
+
+Name: Laas
+Speed: 12 km/h
+Capacity: 12 persons
+
+Name: Lanose
+Speed: 20 km/h
+Capacity: 20 persons
+
